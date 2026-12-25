@@ -106,6 +106,14 @@ section{padding:46px 0}.proof div{background:rgba(255,255,255,.06)}
 .how-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 0}.how-strip div{background:rgba(173,255,47,.08);border:1px solid rgba(173,255,47,.28);border-radius:16px;padding:14px}.how-strip b{color:#ADFF2F;display:block;margin-bottom:5px}.how-strip span{color:#e2e8f0;font-size:14px;line-height:1.45}
 @media(max-width:760px){.how-strip{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Animated own demo */
+.demo{overflow:hidden}.demo-screen{background:#03140f;border:1px solid rgba(173,255,47,.35);border-radius:22px;padding:18px}
+.demo-bar{display:flex;gap:7px;margin-bottom:16px}.demo-bar i{width:11px;height:11px;border-radius:50%;background:#ADFF2F;display:block;opacity:.9}.demo-bar i:nth-child(2){opacity:.55}.demo-bar i:nth-child(3){opacity:.3}
+@keyframes demoStep{0%,18%{opacity:.35;transform:translateY(6px)}28%,82%{opacity:1;transform:none}92%,100%{opacity:.55}}
+.demo-row{animation:demoStep 9s ease-in-out infinite}.demo-row:nth-child(3){animation-delay:1.2s}.demo-row:nth-child(4){animation-delay:2.4s}
+@keyframes progressFill{from{width:8%}to{width:100%}}
+.progress{height:8px;background:rgba(255,255,255,.1);border-radius:999px;overflow:hidden;margin-top:16px}.progress i{display:block;height:100%;background:linear-gradient(90deg,#7CFC00,#ADFF2F);animation:progressFill 9s linear infinite}
 </style>
 </head>
 <body>
@@ -135,6 +143,21 @@ section{padding:46px 0}.proof div{background:rgba(255,255,255,.06)}
 </aside>
 </div>
 
+
+<section class="demo"><div class="wrap"><div class="panel">
+<span class="tag">Demonstração animada própria</span>
+<h2>Veja em segundos: parado → organizado → aprovado.</h2>
+<p class="sub">Animação ilustrativa da GGFY, sem cliente real e sem promessa de venda. É o fluxo simples: encontrar quem ficou sem resposta, priorizar e só enviar com aprovação.</p>
+<div class="demo-screen" aria-label="Animação demonstrativa do fluxo GGFY">
+<div class="demo-bar"><i></i><i></i><i></i></div>
+<div class="queue">
+<div class="qrow demo-row"><div class="avatar">1</div><div><h4>Interessado parado no WhatsApp</h4><p>Pediu preço e não recebeu retorno.</p></div><span class="pill alta">ACHAR</span></div>
+<div class="qrow demo-row"><div class="avatar">2</div><div><h4>Fila por prioridade</h4><p>Quem tem mais intenção aparece primeiro.</p></div><span class="pill media">ORGANIZAR</span></div>
+<div class="qrow demo-row"><div class="avatar">3</div><div><h4>Mensagem aprovada por você</h4><p>Nada é enviado sem aprovação. Resultado registrado.</p></div><span class="pill baixa">APROVAR</span></div>
+</div>
+<div class="progress"><i></i></div>
+<p class="mock-note">Demonstração visual própria, leve, sem vídeo pesado e sem material de concorrente.</p>
+</div></div></div></section>
 <section id="o-que-recebe"><div class="wrap">
 <h2>O que você recebe no diagnóstico gratuito</h2>
 <p class="sub">Não é uma conversa de venda disfarçada. É uma leitura inicial, concreta, para você enxergar onde o interessado está parando.</p>
