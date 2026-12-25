@@ -36,6 +36,43 @@ section{padding:24px 0}h2{font-size:clamp(25px,7vw,32px);line-height:1.12}.sub{f
 .panel{padding:18px;border-radius:22px}label{margin:15px 0 7px;font-size:15px}select{padding:13px 12px;font-size:16px}
 footer{padding:26px 0 40px}
 }
+
+/* Mobile edge safety: no horizontal cut at 360-390px */
+html,body{width:100%;max-width:100%;overflow-x:clip}
+*,*::before,*::after{box-sizing:border-box}
+.wrap{width:100%;max-width:1120px;margin-inline:auto;padding-inline:24px}
+.hero,section,footer,header,main{max-width:100%;overflow-x:clip}
+.proof>*,.grid>*,.grid2>*,.actions>*{min-width:0;max-width:100%}
+.card,.panel,.proof div,.result{width:100%;max-width:100%;overflow-wrap:anywhere}
+h1,h2,h3,p,li,span,strong,label,select,button,a{overflow-wrap:anywhere}
+.btn{max-width:100%;white-space:normal;text-align:center;line-height:1.25}
+select{width:100%;min-width:0}
+@media(max-width:430px){
+.wrap{padding-inline:22px}
+.hero{padding-top:26px}
+h1{font-size:clamp(30px,9vw,38px)}
+.card,.panel{padding:18px}
+.actions .btn{width:100%}
+}
+@media(max-width:370px){
+.wrap{padding-inline:20px}
+.card,.panel{padding:16px}
+h1{font-size:31px}
+}
+
+/* Desktop edge safety */
+body{overflow-x:clip}
+.wrap{width:min(1120px,100%);margin-left:auto;margin-right:auto}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proof{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.grid,.grid2,.proof{grid-template-columns:minmax(0,1fr)}}
+
+/* GGFY vivid green */
+:root{--blue:#7CFC00;--cyan:#ADFF2F;--green:#7CFC00;--line:#2f6b1f}
+.eyebrow,.card .num,.note,.brand small{color:#ADFF2F}
+.primary,.mark{background:linear-gradient(135deg,#7CFC00,#ADFF2F);color:#071a05}
+.slogan{color:#ADFF2F}
 </style>
 </head>
 <body>
