@@ -8,7 +8,7 @@ Página do Piloto Fundador GGFY: diagnóstico gratuito, exemplo fictício rotula
 - Diagnóstico no navegador, sem coleta de dado sensível
 - Sem promessa de lucro
 - Piloto Fundador: R$97 por 7 dias; continuidade R$297/mês ou R$497/mês após prova de resultado
-- Responsável: Michel, da Saucer, em Parauapebas (PA); contato pelo botão de WhatsApp da página
+- Responsável: Michel, da Saucer; atendimento online para todo o Brasil, contato pelo botão de WhatsApp da página
 - Sem CNPJ ou depoimento publicados sem aprovação/validação
 
 Publicado em: https://ggfy-preview.pages.dev
