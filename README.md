@@ -2,11 +2,13 @@
 
 Think Big. Manage Bigger.
 
-Prévia corrigida após auditoria dura: título por benefício, oferta clara do diagnóstico gratuito, exemplo fictício rotulado, linguagem concreta, diagnóstico com plano de 7 dias, privacidade/LGPD em rascunho e quem somos Saucer sem dado pessoal.
+Página do Piloto Fundador GGFY: diagnóstico gratuito, exemplo fictício rotulado, plano de 7 dias, privacidade/LGPD em rascunho e quem somos Saucer.
 
 - Mobile primeiro
 - Diagnóstico no navegador, sem coleta de dado sensível
 - Sem promessa de lucro
-- Sem preço, contato, CNPJ ou depoimento publicados sem aprovação/validação
+- Piloto Fundador: R$97 por 7 dias; continuidade R$297/mês ou R$497/mês após prova de resultado
+- Responsável: Michel, da Saucer, em Parauapebas (PA); contato pelo botão de WhatsApp da página
+- Sem CNPJ ou depoimento publicados sem aprovação/validação
 
 Publicado em: https://ggfy-preview.pages.dev
