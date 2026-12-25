@@ -114,6 +114,16 @@ section{padding:46px 0}.proof div{background:rgba(255,255,255,.06)}
 .demo-row{animation:demoStep 9s ease-in-out infinite}.demo-row:nth-child(3){animation-delay:1.2s}.demo-row:nth-child(4){animation-delay:2.4s}
 @keyframes progressFill{from{width:8%}to{width:100%}}
 .progress{height:8px;background:rgba(255,255,255,.1);border-radius:999px;overflow:hidden;margin-top:16px}.progress i{display:block;height:100%;background:linear-gradient(90deg,#7CFC00,#ADFF2F);animation:progressFill 9s linear infinite}
+
+/* Edge fix 360px priority */
+html,body{overflow-x:clip!important;width:100%;max-width:100%}
+.wrap{width:100%!important;max-width:1120px!important;margin-inline:auto!important;padding-left:20px!important;padding-right:20px!important;box-sizing:border-box!important}
+.hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+.hero-copy,.mockup,.demo-screen,.panel,.card,.proof>*,.how-strip>*,.kpi,.qrow{min-width:0!important;max-width:100%!important;box-sizing:border-box!important}
+.actions .btn,.btn{max-width:100%!important;box-sizing:border-box!important}
+h1,h2,h3,h4,p,span,strong{overflow-wrap:break-word;word-break:normal}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:430px){.wrap{padding-left:20px!important;padding-right:20px!important}.panel,.card,.mockup,.demo-screen{padding:16px!important}.actions .btn{width:100%!important}}
 </style>
 </head>
 <body>
