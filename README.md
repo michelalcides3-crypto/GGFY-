@@ -2,7 +2,7 @@
 
 Think Big. Manage Bigger.
 
-Página do Piloto Fundador GGFY: diagnóstico gratuito, exemplo fictício rotulado, plano de 7 dias, privacidade/LGPD em rascunho e quem somos Saucer.
+Página oficial GGFY: diagnóstico gratuito, exemplo de operação, plano de 7 dias, privacidade e LGPD e quem somos Saucer.
 
 - Mobile primeiro
 - Diagnóstico no navegador, sem coleta de dado sensível
@@ -11,4 +11,3 @@ Página do Piloto Fundador GGFY: diagnóstico gratuito, exemplo fictício rotula
 - Responsável: Michel, da Saucer; atendimento online para todo o Brasil, contato pelo botão de WhatsApp da página
 - Sem CNPJ ou depoimento publicados sem aprovação/validação
 
-Publicado em: https://ggfy-preview.pages.dev
